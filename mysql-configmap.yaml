@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: mysql-config
+data:
+  MYSQL_DATABASE: devopsdb
+  MYSQL_USER: devopsuser
+  MYSQL_PASSWORD: devops-lab-only
+  MYSQL_ROOT_PASSWORD: root-lab-only
